@@ -6,6 +6,20 @@ Designed to run privately and locally, InstaFile monitors an input directory, in
 
 ---
 
+## 📸 Screenshots & Preview
+
+<p align="center">
+  <img src="docs/images/dashboard.png" width="85%" alt="InstaFile Dashboard Preview" />
+</p>
+
+<p align="center">
+  <img src="docs/images/downloads.png" width="42%" alt="Downloads Tab" />
+  &nbsp;&nbsp;
+  <img src="docs/images/settings.png" width="42%" alt="Settings Tab" />
+</p>
+
+---
+
 ## ✨ Key Features
 
 - 🕵️‍♂️ **Real-Time Folder Watcher**: Automatically monitors your inbox directory (`buzon_entrada`), processing new documents the moment they arrive.
