@@ -1,0 +1,12 @@
+{
+    "watcher_path": "buzon_entrada",
+    "output_path": "escaneos_salida",
+    "notifications": {
+        "processing_complete": true,
+        "error_alerts": true,
+        "watcher_pulse": true
+    },
+    "ai_provider": "Ollama (Local)",
+    "ai_model": "llama3",
+    "theme": "light"
+}

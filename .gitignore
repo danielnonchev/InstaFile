@@ -1,0 +1,54 @@
+# --- Entornos Virtuales y Dependencias de Python ---
+venv/
+.venv/
+env/
+ENV/
+bin/
+lib/
+include/
+pip-selfcheck.json
+
+# --- Cachés de compilación ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+
+# --- Compilados y Empaquetado (PyInstaller, etc.) ---
+build/
+dist/
+*.spec
+*.exe
+
+# --- Binarios Locales y Modelos de Inteligencia Artificial ---
+# Excluye Ollama embebido y todos sus modelos descargados (pesan gigabytes)
+bundled_ollama/
+7za.exe
+
+# --- Archivos de Trabajo Local (Temporales / Entradas y Salidas de la App) ---
+# Estas carpetas se crean automáticamente al arrancar la aplicación
+buzon_entrada/*
+!buzon_entrada/.gitkeep
+escaneos_salida/*
+!escaneos_salida/.gitkeep
+temp_uploads/*
+!temp_uploads/.gitkeep
+logs/*
+!logs/.gitkeep
+
+# --- Archivos de Configuración e Historial Local ---
+# Evita subir tus rutas de disco locales y tus historiales de documentos
+config.json
+history.json
+
+# --- Archivos de Sistema y Entornos de Desarrollo ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log

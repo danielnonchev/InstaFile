@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+watchdog
+pypdf
+pytesseract
+pdf2image
+python-multipart
+customtkinter
