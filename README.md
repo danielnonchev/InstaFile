@@ -25,7 +25,6 @@ Designed to run privately and locally, InstaFile monitors an input directory, in
 - 🕵️‍♂️ **Real-Time Folder Watcher**: Automatically monitors your inbox directory (`buzon_entrada`), processing new documents the moment they arrive.
 - 🔍 **Multi-Format OCR**: Extracts text from images (`pytesseract`) and PDFs (`pypdf` / `pdf2image`), even from low-resolution or scanned files.
 - 🧠 **Semantic Classification with Local AI**: Classifies, categorizes, and generates smart filename suggestions based on the actual content of the document using local LLMs (defaults to `llama3` via Ollama).
-- 💻 **Premium Web Interface**: An intuitive dashboard featuring file processing history with context menus, system configuration, and an integrated AI model download manager.
 - 🔒 **100% Private and Secure**: By running OCR processing and Ollama locally, your confidential documents never leave your machine.
 - ⚙️ **Simple Configuration**: Manage input/output paths, active AI models, and notification alerts directly from the settings panel.
 
